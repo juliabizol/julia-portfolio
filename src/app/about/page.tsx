@@ -280,6 +280,9 @@ export default function AboutPage() {
             {/* Resume CTA continuation */}
             <div className="border-t border-slate-800/60" />
             <div className="pt-14 md:pt-16 max-w-[600px]">
+              <h3 className="text-[20px] md:text-[24px] font-semibold text-white mb-4 md:mb-5">
+                Want to see the full story?
+              </h3>
               <p className="text-[16px] leading-[26px] text-slate-300 mb-6">
                 Download my résumé for a more detailed overview of my
                 experience, projects, and accomplishments.
