@@ -416,7 +416,7 @@ export default function AboutPage() {
                     >
                       &ldquo;
                     </span>
-                    <blockquote className="mt-2 text-[16px] leading-[26px] text-slate-300 italic">
+                    <blockquote className="mt-2 text-[16px] leading-[26px] text-slate-300">
                       {t.quote}
                     </blockquote>
                   </div>
