@@ -48,6 +48,14 @@ const skills = [
 
 const experience = [
   {
+    period: "2026 – Present",
+    title: "Product Designer",
+    org: "Acuity Insights · Education Technology",
+    desc: "Lead end-to-end product design for SaaS solutions supporting higher education admissions and candidate assessment at scale. Drive product discovery and design across complex, multi-user workflows, translating research, customer feedback, and product insights into actionable design opportunities. Partner with Product, Engineering, Research, and Product Marketing to shape product direction, improve user experiences and operational efficiency, and contribute to scalable design patterns across a multi-product ecosystem.",
+    logo: "/acuity-insights-logo-rounded.png",
+    company: "Acuity Insights",
+  },
+  {
     period: "2024 – 2026",
     title: "Product Designer",
     org: "PetScreening · Pet & Hospitality Technology",
