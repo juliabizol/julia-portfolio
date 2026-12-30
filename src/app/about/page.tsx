@@ -120,7 +120,23 @@ const achievements = [
   },
 ];
 
-const testimonials = [
+type Testimonial = {
+  quote: string;
+  name: string;
+  title: string;
+  /** Optional photo path (e.g. "/testimonials/maryin-ortiz.jpg"). Falls back to initials. */
+  avatar?: string;
+};
+
+/** First and last initials, e.g. "Gustavo Felix Gomes" → "GG". */
+function getInitials(name: string) {
+  const parts = name.trim().split(/\s+/);
+  const first = parts[0]?.[0] ?? "";
+  const last = parts.length > 1 ? parts[parts.length - 1][0] : "";
+  return (first + last).toUpperCase();
+}
+
+const testimonials: Testimonial[] = [
   {
     quote:
       "When working on the Design System, Julia consistently brought thoughtful and well-considered solutions. She was able to identify opportunities for improvement, connect them with broader product needs, and propose solutions that helped make the system more consistent, scalable, and useful for the teams working with it.",
@@ -396,13 +412,31 @@ export default function AboutPage() {
                   <p className="text-[16px] leading-[26px] text-slate-300 italic">
                     &ldquo;{t.quote}&rdquo;
                   </p>
-                  <div className="flex flex-col gap-0.5 pt-3 border-t border-slate-700">
-                    <span className="text-[14px] font-semibold text-white">
-                      {t.name}
-                    </span>
-                    <span className="text-[12px] md:text-[13px] text-slate-400">
-                      {t.title}
-                    </span>
+                  <div className="flex items-center gap-3 pt-5 border-t border-slate-700">
+                    {t.avatar ? (
+                      <Image
+                        src={t.avatar}
+                        alt={t.name}
+                        width={40}
+                        height={40}
+                        className="size-10 shrink-0 rounded-full object-cover"
+                      />
+                    ) : (
+                      <span
+                        aria-hidden="true"
+                        className="flex size-10 shrink-0 items-center justify-center rounded-full border border-violet-400/30 bg-violet-500/15 text-[14px] font-semibold text-violet-200"
+                      >
+                        {getInitials(t.name)}
+                      </span>
+                    )}
+                    <div className="flex flex-col gap-0.5">
+                      <span className="text-[14px] font-semibold text-white">
+                        {t.name}
+                      </span>
+                      <span className="text-[12px] md:text-[13px] text-slate-400">
+                        {t.title}
+                      </span>
+                    </div>
                   </div>
                 </div>
               ))}
