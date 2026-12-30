@@ -18,23 +18,27 @@ export function About() {
       <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 pb-20 md:pb-28 lg:pb-32">
         <div className="flex flex-col lg:flex-row items-start gap-10 lg:gap-20">
           {/* Photo */}
-          <div className="relative w-full lg:w-[400px] lg:shrink-0 h-[360px] sm:h-[460px] lg:h-[500px] overflow-hidden rounded-2xl border border-slate-700">
-            <Image
-              src="/julia.jpeg"
-              alt="Julia Bizol"
-              fill
-              className="object-cover"
-              style={{ objectPosition: "center 20%" }}
-              sizes="(min-width: 1024px) 400px, (min-width: 768px) calc(100vw - 80px), calc(100vw - 40px)"
-              quality={90}
-            />
+          <div className="relative isolate w-full lg:w-[400px] lg:shrink-0">
+            {/* Glow sits behind the photo (-z-10 within this isolated stacking context) */}
             <div
-              className="absolute bottom-0 right-0 h-[200px] w-[200px] rounded-full opacity-40 pointer-events-none"
+              aria-hidden="true"
+              className="absolute -bottom-10 -right-10 -z-10 h-[200px] w-[200px] rounded-full opacity-40 pointer-events-none"
               style={{
                 background: "radial-gradient(circle, var(--color-violet-800), transparent 70%)",
                 filter: "blur(60px)",
               }}
             />
+            <div className="relative h-[360px] sm:h-[460px] lg:h-[500px] overflow-hidden rounded-2xl border border-slate-700">
+              <Image
+                src="/julia.jpeg"
+                alt="Julia Bizol"
+                fill
+                className="object-cover"
+                style={{ objectPosition: "center 20%" }}
+                sizes="(min-width: 1024px) 400px, (min-width: 768px) calc(100vw - 80px), calc(100vw - 40px)"
+                quality={90}
+              />
+            </div>
           </div>
 
           {/* Content */}
