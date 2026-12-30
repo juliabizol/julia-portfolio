@@ -184,7 +184,7 @@ export default function AboutPage() {
                     filter: "blur(60px)",
                   }}
                 />
-                <div className="relative h-[360px] sm:h-[460px] lg:h-[500px] overflow-hidden rounded-2xl border border-slate-700">
+                <div className="relative h-[360px] sm:h-[460px] lg:h-[500px] overflow-hidden rounded-2xl">
                   <Image
                     src="/julia.jpeg"
                     alt="Julia Bizol"

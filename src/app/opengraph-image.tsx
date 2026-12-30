@@ -93,7 +93,6 @@ export default async function Image() {
             width: 360,
             height: 450,
             borderRadius: 24,
-            border: `2px solid ${ogColors.slate700}`,
             overflow: "hidden",
           }}
         >
