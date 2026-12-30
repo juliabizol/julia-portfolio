@@ -407,16 +407,16 @@ export default function AboutPage() {
               {testimonials.map((t, i) => (
                 <div
                   key={i}
-                  className="flex flex-col justify-between gap-5 rounded-xl border border-slate-700 bg-slate-800/50 p-6 md:p-8"
+                  className="flex flex-col justify-between gap-5 rounded-xl border border-slate-700 bg-slate-800/50 p-6 pb-[23px] md:p-8 md:pb-[31px]"
                 >
                   <div>
                     <span
                       aria-hidden="true"
-                      className="block h-8 font-serif text-[72px] leading-[0.9] text-violet-500/60 select-none"
+                      className="block h-[23px] -mt-[3px] font-serif text-[72px] leading-[0.9] text-violet-500/60 select-none"
                     >
                       &ldquo;
                     </span>
-                    <blockquote className="mt-3 text-[16px] leading-[26px] text-slate-300 italic">
+                    <blockquote className="mt-2 text-[16px] leading-[26px] text-slate-300 italic">
                       {t.quote}
                     </blockquote>
                   </div>
