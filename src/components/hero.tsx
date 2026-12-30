@@ -1,7 +1,7 @@
 import { Tag } from "@/components/tag";
 
-/** Set to true to show the "Available" badge above the headline again. */
-const SHOW_AVAILABLE_BADGE = false;
+/** Set to false to hide the "Open to connect" badge above the headline. */
+const SHOW_STATUS_BADGE = true;
 
 export function Hero() {
   return (
@@ -16,8 +16,8 @@ export function Hero() {
       />
 
       <div className="flex flex-col items-center px-5 sm:px-12 lg:px-40 pt-14 md:pt-20 lg:pt-24 pb-[74px] md:pb-24 lg:pb-28 max-w-[1440px] mx-auto text-center">
-        {/* Available badge */}
-        {SHOW_AVAILABLE_BADGE && (
+        {/* Status badge */}
+        {SHOW_STATUS_BADGE && (
           <Tag
             variant="accent"
             size="md"
@@ -25,7 +25,7 @@ export function Hero() {
             dotClassName="bg-green-500"
             className="mb-6 md:mb-8"
           >
-            Available
+            Open to connect
           </Tag>
         )}
 
