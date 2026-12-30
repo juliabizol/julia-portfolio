@@ -1,5 +1,8 @@
 import { Tag } from "@/components/tag";
 
+/** Set to true to show the "Available" badge above the headline again. */
+const SHOW_AVAILABLE_BADGE = false;
+
 export function Hero() {
   return (
     <section className="relative w-full">
@@ -14,15 +17,17 @@ export function Hero() {
 
       <div className="flex flex-col items-center px-5 sm:px-12 lg:px-40 pt-14 md:pt-20 lg:pt-24 pb-[74px] md:pb-24 lg:pb-28 max-w-[1440px] mx-auto text-center">
         {/* Available badge */}
-        <Tag
-          variant="accent"
-          size="md"
-          dot
-          dotClassName="bg-green-500"
-          className="mb-6 md:mb-8"
-        >
-          Available
-        </Tag>
+        {SHOW_AVAILABLE_BADGE && (
+          <Tag
+            variant="accent"
+            size="md"
+            dot
+            dotClassName="bg-green-500"
+            className="mb-6 md:mb-8"
+          >
+            Available
+          </Tag>
+        )}
 
         {/* Headline */}
         <h1 className="max-w-[900px] text-[40px] sm:text-[56px] lg:text-[72px] font-bold leading-[1.1] lg:leading-[80px] tracking-[-0.02em] text-white">
