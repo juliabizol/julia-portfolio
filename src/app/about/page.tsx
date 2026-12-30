@@ -412,7 +412,7 @@ export default function AboutPage() {
                   <div>
                     <span
                       aria-hidden="true"
-                      className="block h-[23px] -mt-[3px] font-serif text-[72px] leading-[0.9] text-violet-500/60 select-none"
+                      className="block h-[23px] -mt-[3px] font-serif text-[72px] leading-[0.9] text-violet-600/60 select-none"
                     >
                       &ldquo;
                     </span>
