@@ -418,7 +418,7 @@ export default function AboutPage() {
                     <svg
                       aria-hidden="true"
                       viewBox="0 0 31 25"
-                      className="block h-5 w-auto text-violet-700/60"
+                      className="block h-5 w-auto text-violet-900/50"
                       fill="currentColor"
                     >
                       <path d="M0 18C0 9 4 3 11 0l1.5 2.2C8.5 4.5 6.5 7.5 6.6 11A7 7 0 1 1 0 18Z" />
