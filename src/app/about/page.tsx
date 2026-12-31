@@ -321,8 +321,7 @@ export default function AboutPage() {
                 Want to see the full story?
               </h3>
               <p className="text-[16px] leading-[26px] text-slate-300 mb-6">
-                Download my résumé for a more detailed overview of my
-                experience, projects, and accomplishments.
+                Download my résumé for a detailed career overview.
               </p>
               <a
                 href="/Julia_Bizol_Resume.pdf"
