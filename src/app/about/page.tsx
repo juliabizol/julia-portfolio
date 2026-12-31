@@ -10,6 +10,9 @@ import { JsonLd } from "@/components/json-ld";
 import { getBreadcrumbJsonLd } from "@/lib/structured-data";
 import { GlassIcon } from "@/components/glass-icon";
 
+/** Set to true to show the "How I Work" (process) section again. */
+const SHOW_PROCESS_SECTION = false;
+
 const title = "Julia Bizol | About";
 const description = SITE_DESCRIPTION;
 
@@ -549,8 +552,8 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 7. My Process */}
-        <Process divider />
+        {/* 7. My Process ("How I Work") — hidden for now */}
+        {SHOW_PROCESS_SECTION && <Process divider />}
 
         <Contact divider />
       </main>
