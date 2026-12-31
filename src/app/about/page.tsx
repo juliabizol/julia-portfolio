@@ -114,7 +114,7 @@ const education = [
     qualification: "UX Design Nanodegree",
     institution: "Udacity",
     desc: [
-      "Completed a project-based program covering the UX design process, from user research and problem definition to prototyping, usability testing, and developer handoff. Coursework emphasized translating research findings into design decisions and refining interactive prototypes through user feedback.",
+      "Completed a hands-on UX program covering user research, problem definition, prototyping, usability testing, and developer handoff, with an emphasis on research-driven design and iterative improvements based on user feedback.",
       "For my course project, I designed an app offering art courses, with a concept for using image recognition to help learners evaluate the artwork they created during lessons.",
     ],
     logo: "/udacity-logo.png",
