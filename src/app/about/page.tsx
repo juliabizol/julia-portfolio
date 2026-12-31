@@ -41,6 +41,7 @@ const skills = [
   "Systems Thinking",
   "Product Discovery",
   "User Research",
+  "Surveys",
   "Product Analytics",
   "Usability Testing",
   "Interaction Design",
