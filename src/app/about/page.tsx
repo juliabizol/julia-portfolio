@@ -126,6 +126,7 @@ const education = [
     institution: "UNIVALI — Universidade do Vale do Itajaí",
     desc: [
       "Completed an undergraduate degree in Graphic Design, with coursework that also included web design and HTML fundamentals, connecting visual communication with the design and implementation of digital interfaces.",
+      "For my final project, I developed a comprehensive design project for a sporting event, bringing together visual identity, a website, promotional materials, and on-site signage.",
     ],
     logo: "/univali-logo.png",
     school: "UNIVALI",
