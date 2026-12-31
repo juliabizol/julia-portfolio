@@ -73,7 +73,7 @@ const experience = [
   },
   {
     period: "2020 – 2021",
-    title: "UX/UI Designer",
+    title: "UX Designer",
     org: "Henry Schein · Healthcare Technology",
     desc: "Improved the customer experience of a B2B e-commerce platform through UX improvements, responsive design, and close collaboration with Marketing and Engineering, strengthening usability and information architecture across key customer journeys.",
     logo: "/hs-logo.png",
@@ -81,11 +81,11 @@ const experience = [
   },
   {
     period: "2015 – 2020",
-    title: "Product Designer / UX/UI Designer",
-    org: "AutoImpact · Automotive Technology",
+    title: "UX Designer",
+    org: "Autoimpact · Automotive Technology",
     desc: "Built the company's digital products from research through implementation, conducting field research, designing mobile applications, websites, and customer-facing experiences while working directly with business stakeholders to translate user needs into practical product solutions.",
     logo: "/ai-logo.png",
-    company: "AutoImpact",
+    company: "Autoimpact",
   },
   {
     period: "2014 – 2015",
