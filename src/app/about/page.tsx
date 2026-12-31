@@ -361,60 +361,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 3. Education */}
-        <section className="w-full border-t border-slate-800/60">
-          <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
-            <div className="mb-10 md:mb-12 flex flex-col gap-3">
-              <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
-                EDUCATION
-              </p>
-              <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
-                Academic Background
-              </h2>
-            </div>
-            <div className="flex flex-col">
-              {education.map((item) => (
-                <div
-                  key={item.qualification}
-                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 md:gap-12 py-8 md:py-10 last:pb-0 border-t border-slate-800/60"
-                >
-                  <div className="flex items-start gap-4">
-                    <Image
-                      src={item.logo}
-                      alt={`${item.school} logo`}
-                      width={56}
-                      height={56}
-                      className="shrink-0"
-                    />
-                    <div>
-                      <p className="text-[13px] font-medium text-slate-400 mb-1">
-                        {item.period}
-                      </p>
-                      <h3 className="text-[15px] font-semibold text-white">
-                        {item.qualification}
-                      </h3>
-                      <p className="text-[13px] text-slate-400 mt-0.5">
-                        {item.institution}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex flex-col gap-4 max-w-[68ch]">
-                    {item.desc.map((paragraph) => (
-                      <p
-                        key={paragraph.slice(0, 32)}
-                        className="text-[16px] leading-[26px] text-slate-300"
-                      >
-                        {paragraph}
-                      </p>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* 4. Testimonials */}
+        {/* 3. Testimonials */}
         <section className="w-full border-t border-slate-800/60">
           <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
             <div className="mb-10 md:mb-12 flex flex-col gap-3">
@@ -471,6 +418,59 @@ export default function AboutPage() {
                         {t.title}
                       </span>
                     </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 4. Education */}
+        <section className="w-full border-t border-slate-800/60">
+          <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
+            <div className="mb-10 md:mb-12 flex flex-col gap-3">
+              <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
+                EDUCATION
+              </p>
+              <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
+                Academic Background
+              </h2>
+            </div>
+            <div className="flex flex-col">
+              {education.map((item) => (
+                <div
+                  key={item.qualification}
+                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 md:gap-12 py-8 md:py-10 last:pb-0 border-t border-slate-800/60"
+                >
+                  <div className="flex items-start gap-4">
+                    <Image
+                      src={item.logo}
+                      alt={`${item.school} logo`}
+                      width={56}
+                      height={56}
+                      className="shrink-0"
+                    />
+                    <div>
+                      <p className="text-[13px] font-medium text-slate-400 mb-1">
+                        {item.period}
+                      </p>
+                      <h3 className="text-[15px] font-semibold text-white">
+                        {item.qualification}
+                      </h3>
+                      <p className="text-[13px] text-slate-400 mt-0.5">
+                        {item.institution}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex flex-col gap-4 max-w-[68ch]">
+                    {item.desc.map((paragraph) => (
+                      <p
+                        key={paragraph.slice(0, 32)}
+                        className="text-[16px] leading-[26px] text-slate-300"
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
                   </div>
                 </div>
               ))}
