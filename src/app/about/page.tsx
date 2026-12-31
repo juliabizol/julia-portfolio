@@ -351,10 +351,10 @@ export default function AboutPage() {
           <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
             <div className="mb-10 md:mb-12 flex flex-col gap-3">
               <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
-                BACKGROUND
+                EDUCATION
               </p>
               <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
-                Education
+                Academic Background
               </h2>
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-6">
