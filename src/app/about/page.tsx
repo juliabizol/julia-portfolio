@@ -103,8 +103,7 @@ const education = [
     qualification: "Postgraduate Degree in UX Design",
     institution: "PUCRS — Pontifical Catholic University of Rio Grande do Sul",
     desc: [
-      "Completed a multidisciplinary postgraduate program covering UX research, interaction and service design, accessibility, design systems, conversational interfaces, and data visualization, with faculty including Don Norman, Tomer Sharon, and Joe Natoli.",
-      "For my final project, I conducted usability testing on an e-commerce website, analyzed the findings, and prioritized recommendations based on the issues users encountered.",
+      "Multidisciplinary program covering UX research, service design, accessibility, conversational interfaces, and data visualization, with faculty including Don Norman, Tomer Sharon, and Joe Natoli. Final project focused on e-commerce usability testing, analysis, and prioritizing design recommendations.",
     ],
     logo: "/pucrs-logo.png",
     school: "PUCRS",
@@ -114,8 +113,7 @@ const education = [
     qualification: "UX Design Nanodegree",
     institution: "Udacity",
     desc: [
-      "Completed a hands-on UX program covering user research, problem definition, prototyping, usability testing, and developer handoff, with an emphasis on research-driven design and iterative improvements based on user feedback.",
-      "For my course project, I designed an app offering art courses, with a concept for using image recognition to help learners evaluate the artwork they created during lessons.",
+      "Hands-on program covering user research, problem definition, prototyping, usability testing, and developer handoff, emphasizing research-driven decisions and iterative design. Course project focused on an art learning app concept using image recognition to help learners evaluate their artwork.",
     ],
     logo: "/udacity-logo.png",
     school: "Udacity",
@@ -125,8 +123,7 @@ const education = [
     qualification: "Technology Degree in Graphic Design",
     institution: "UNIVALI — Universidade do Vale do Itajaí",
     desc: [
-      "Completed an undergraduate degree in Graphic Design, with coursework that also included web design and HTML fundamentals, connecting visual communication with the design and implementation of digital interfaces.",
-      "For my final project, I developed a comprehensive design project for a sporting event, bringing together visual identity, a website, promotional materials, and on-site signage.",
+      "Graphic Design program combining visual communication with coursework in web design and HTML fundamentals, connecting design principles with digital applications. Final project integrated visual identity, a website, printed promotional materials, and on-site signage for a recurring sporting event.",
     ],
     logo: "/univali-logo.png",
     school: "UNIVALI",
