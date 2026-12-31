@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ExternalLink, CircleStar, Trophy, GraduationCap } from "lucide-react";
+import { ExternalLink, CircleStar, Trophy } from "lucide-react";
 import { StickyNav } from "@/components/nav";
 import { Process } from "@/components/process";
 import { Contact } from "@/components/contact";
@@ -99,19 +99,36 @@ const experience = [
 
 const education = [
   {
+    period: "2022–2023",
     qualification: "Postgraduate Degree in UX Design",
     institution: "PUCRS — Pontifical Catholic University of Rio Grande do Sul",
-    period: "2022–2023",
+    desc: [
+      "Completed a multidisciplinary postgraduate program covering UX research, interaction and service design, accessibility, design systems, conversational interfaces, and data visualization, with faculty including Don Norman, Tomer Sharon, and Joe Natoli.",
+      "For my final project, I conducted usability testing on an e-commerce website, analyzed the findings, and prioritized recommendations based on the issues users encountered.",
+    ],
+    logo: "/pucrs-logo.png",
+    school: "PUCRS",
   },
   {
+    period: "2020",
     qualification: "UX Design Nanodegree",
     institution: "Udacity",
-    period: "2020",
+    desc: [
+      "Completed a project-based program covering the UX design process, from user research and problem definition to prototyping, usability testing, and developer handoff. Coursework emphasized translating research findings into design decisions and refining interactive prototypes through user feedback.",
+      "For my course project, I designed an app offering art courses, with a concept for using image recognition to help learners evaluate the artwork they created during lessons.",
+    ],
+    logo: "/udacity-logo.png",
+    school: "Udacity",
   },
   {
-    qualification: "Higher Technology Degree in Graphic Design",
-    institution: "UNIVALI — Universidade do Vale do Itajaí",
     period: "2011–2013",
+    qualification: "Technology Degree in Graphic Design",
+    institution: "UNIVALI — Universidade do Vale do Itajaí",
+    desc: [
+      "Completed an undergraduate degree in Graphic Design, with coursework that also included web design and HTML fundamentals, connecting visual communication with the design and implementation of digital interfaces.",
+    ],
+    logo: "/univali-logo.png",
+    school: "UNIVALI",
   },
 ];
 
@@ -357,23 +374,45 @@ export default function AboutPage() {
                 Academic Background
               </h2>
             </div>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-6">
+            <div className="flex flex-col">
               {education.map((item) => (
-                <li
+                <div
                   key={item.qualification}
-                  className="flex h-full flex-col gap-3 rounded-xl border border-slate-700 bg-slate-800/50 p-6 md:p-7"
+                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 md:gap-12 py-8 md:py-10 border-t border-slate-800/60"
                 >
-                  <GlassIcon icon={GraduationCap} className="mb-2" />
-                  <h3 className="text-[17px] md:text-[18px] font-semibold text-white">
-                    {item.qualification}
-                  </h3>
-                  <p className="text-[14px] leading-[22px] text-slate-300">
-                    {item.institution}
-                  </p>
-                  <p className="mt-auto text-[13px] text-slate-400">{item.period}</p>
-                </li>
+                  <div className="flex items-start gap-4">
+                    <Image
+                      src={item.logo}
+                      alt={`${item.school} logo`}
+                      width={56}
+                      height={56}
+                      className="shrink-0"
+                    />
+                    <div>
+                      <p className="text-[13px] font-medium text-slate-400 mb-1">
+                        {item.period}
+                      </p>
+                      <h3 className="text-[15px] font-semibold text-white">
+                        {item.qualification}
+                      </h3>
+                      <p className="text-[13px] text-slate-400 mt-0.5">
+                        {item.institution}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex flex-col gap-4 max-w-[68ch]">
+                    {item.desc.map((paragraph) => (
+                      <p
+                        key={paragraph.slice(0, 32)}
+                        className="text-[16px] leading-[26px] text-slate-300"
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
         </section>
 
