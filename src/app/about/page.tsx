@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ExternalLink, CircleStar, Trophy } from "lucide-react";
+import { ExternalLink, CircleStar, Trophy, GraduationCap } from "lucide-react";
 import { StickyNav } from "@/components/nav";
 import { Process } from "@/components/process";
 import { Contact } from "@/components/contact";
@@ -349,26 +349,28 @@ export default function AboutPage() {
         {/* 3. Education */}
         <section className="w-full border-t border-slate-800/60">
           <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
-            <h2 className="mb-8 md:mb-10 text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
-              Education
-            </h2>
-            <ul className="flex flex-col border-b border-slate-800/60">
+            <div className="mb-10 md:mb-12 flex flex-col gap-3">
+              <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
+                BACKGROUND
+              </p>
+              <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
+                Education
+              </h2>
+            </div>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-6">
               {education.map((item) => (
                 <li
                   key={item.qualification}
-                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-2 md:gap-12 py-6 md:py-8 border-t border-slate-800/60"
+                  className="flex h-full flex-col gap-3 rounded-xl border border-slate-700 bg-slate-800/50 p-6 md:p-7"
                 >
-                  <p className="text-[13px] font-medium text-slate-400 md:pt-[3px]">
-                    {item.period}
+                  <GlassIcon icon={GraduationCap} className="mb-2" />
+                  <h3 className="text-[17px] md:text-[18px] font-semibold text-white">
+                    {item.qualification}
+                  </h3>
+                  <p className="text-[14px] leading-[22px] text-slate-300">
+                    {item.institution}
                   </p>
-                  <div className="flex flex-col gap-1">
-                    <h3 className="text-[16px] md:text-[18px] font-semibold text-white">
-                      {item.qualification}
-                    </h3>
-                    <p className="text-[14px] md:text-[15px] text-slate-400">
-                      {item.institution}
-                    </p>
-                  </div>
+                  <p className="mt-auto text-[13px] text-slate-400">{item.period}</p>
                 </li>
               ))}
             </ul>
