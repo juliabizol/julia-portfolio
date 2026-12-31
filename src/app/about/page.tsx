@@ -328,78 +328,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 3. Skills & Expertise */}
-        <section className="w-full border-t border-slate-800/60">
-          <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
-            <div className="w-full md:w-2/3 lg:w-1/2">
-              <div className="mb-10 md:mb-12 flex flex-col gap-3">
-                <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
-                  EXPERTISE
-                </p>
-                <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
-                  Core Capabilities
-                </h2>
-                <p className="text-[16px] leading-[26px] text-slate-300 max-w-xl">
-                  A multidisciplinary approach to designing products that
-                  balance user needs, business goals, and technical
-                  constraints.
-                </p>
-              </div>
-              <div className="flex flex-wrap gap-3">
-                {skills.map((skill) => (
-                  <Tag key={skill} variant="neutral" size="md">
-                    {skill}
-                  </Tag>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 4. Recognition & Achievements */}
-        <section className="w-full border-t border-slate-800/60">
-          <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
-            <div className="mb-10 md:mb-12 flex flex-col gap-3">
-              <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
-                RECOGNITION
-              </p>
-              <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
-                Awards &amp; Achievements
-              </h2>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-6">
-              {achievements.map((item) => {
-                const Icon = achievementIcons[item.icon];
-                return (
-                  <div
-                    key={item.label}
-                    className="flex h-full flex-col gap-3 rounded-xl border border-slate-700 bg-slate-800/50 p-6 md:p-7"
-                  >
-                    <GlassIcon icon={Icon} className="mb-2" />
-                    <h3 className="text-[17px] md:text-[18px] font-semibold text-white">
-                      {item.label}
-                    </h3>
-                    <p className="text-[13px] text-slate-400">{item.meta}</p>
-                    <p className="text-[14px] leading-[22px] text-slate-300">
-                      {item.desc}
-                    </p>
-                    <a
-                      href={item.linkHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-auto inline-flex items-center gap-1.5 pb-1 -mb-1 text-[14px] font-medium text-violet-300 hover:text-white active:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-                    >
-                      {item.linkLabel}
-                      <ExternalLink size={14} strokeWidth={2} />
-                    </a>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        {/* 5. Testimonials */}
+        {/* 3. Testimonials */}
         <section className="w-full border-t border-slate-800/60">
           <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
             <div className="mb-10 md:mb-12 flex flex-col gap-3">
@@ -459,6 +388,77 @@ export default function AboutPage() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 4. Skills & Expertise */}
+        <section className="w-full border-t border-slate-800/60">
+          <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
+            <div className="w-full md:w-2/3 lg:w-1/2">
+              <div className="mb-10 md:mb-12 flex flex-col gap-3">
+                <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
+                  EXPERTISE
+                </p>
+                <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
+                  Core Capabilities
+                </h2>
+                <p className="text-[16px] leading-[26px] text-slate-300 max-w-xl">
+                  A multidisciplinary approach to designing products that
+                  balance user needs, business goals, and technical
+                  constraints.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                {skills.map((skill) => (
+                  <Tag key={skill} variant="neutral" size="md">
+                    {skill}
+                  </Tag>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 5. Recognition & Achievements */}
+        <section className="w-full border-t border-slate-800/60">
+          <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
+            <div className="mb-10 md:mb-12 flex flex-col gap-3">
+              <p className="text-[13px] font-medium tracking-[0.03em] text-violet-300">
+                RECOGNITION
+              </p>
+              <h2 className="text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
+                Awards &amp; Achievements
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-6">
+              {achievements.map((item) => {
+                const Icon = achievementIcons[item.icon];
+                return (
+                  <div
+                    key={item.label}
+                    className="flex h-full flex-col gap-3 rounded-xl border border-slate-700 bg-slate-800/50 p-6 md:p-7"
+                  >
+                    <GlassIcon icon={Icon} className="mb-2" />
+                    <h3 className="text-[17px] md:text-[18px] font-semibold text-white">
+                      {item.label}
+                    </h3>
+                    <p className="text-[13px] text-slate-400">{item.meta}</p>
+                    <p className="text-[14px] leading-[22px] text-slate-300">
+                      {item.desc}
+                    </p>
+                    <a
+                      href={item.linkHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-auto inline-flex items-center gap-1.5 pb-1 -mb-1 text-[14px] font-medium text-violet-300 hover:text-white active:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                    >
+                      {item.linkLabel}
+                      <ExternalLink size={14} strokeWidth={2} />
+                    </a>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
