@@ -9,6 +9,7 @@ import { SITE_NAME, SITE_DESCRIPTION } from "@/lib/site";
 import { JsonLd } from "@/components/json-ld";
 import { getBreadcrumbJsonLd } from "@/lib/structured-data";
 import { GlassIcon } from "@/components/glass-icon";
+import { CareerList, type CareerItem } from "@/components/career-list";
 
 /** Set to true to show the "How I Work" (process) section again. */
 const SHOW_PROCESS_SECTION = false;
@@ -50,7 +51,7 @@ const skills = [
   "AI Product Design",
 ];
 
-const experience = [
+const experience: CareerItem[] = [
   {
     period: "2026 – Present",
     title: "Product Designer",
@@ -283,36 +284,7 @@ export default function AboutPage() {
                 products today.
               </p>
             </div>
-            <div className="flex flex-col">
-              {experience.map((item, i) => (
-                <div
-                  key={i}
-                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 md:gap-12 py-8 md:py-10 border-t border-slate-800/60"
-                >
-                  <div className="flex items-start gap-4">
-                    <Image
-                      src={item.logo}
-                      alt={`${item.company} logo`}
-                      width={56}
-                      height={56}
-                      className="shrink-0"
-                    />
-                    <div>
-                      <p className="text-[13px] font-medium text-slate-400 mb-1">
-                        {item.period}
-                      </p>
-                      <p className="text-[15px] font-semibold text-white">
-                        {item.title}
-                      </p>
-                      <p className="text-[13px] text-slate-400 mt-0.5">{item.org}</p>
-                    </div>
-                  </div>
-                  <p className="text-[16px] leading-[26px] text-slate-300 max-w-[68ch]">
-                    {item.desc}
-                  </p>
-                </div>
-              ))}
-            </div>
+            <CareerList items={experience} />
 
             {/* Resume CTA continuation */}
             <div className="border-t border-slate-800/60" />
