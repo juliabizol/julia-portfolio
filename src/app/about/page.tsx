@@ -378,7 +378,7 @@ export default function AboutPage() {
               {education.map((item) => (
                 <div
                   key={item.qualification}
-                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 md:gap-12 py-8 md:py-10 border-t border-slate-800/60"
+                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-4 md:gap-12 py-8 md:py-10 last:pb-0 border-t border-slate-800/60"
                 >
                   <div className="flex items-start gap-4">
                     <Image
