@@ -97,6 +97,24 @@ const experience = [
   },
 ];
 
+const education = [
+  {
+    qualification: "Postgraduate Degree in UX Design",
+    institution: "PUCRS — Pontifical Catholic University of Rio Grande do Sul",
+    period: "2022–2023",
+  },
+  {
+    qualification: "UX Design Nanodegree",
+    institution: "Udacity",
+    period: "2020",
+  },
+  {
+    qualification: "Higher Technology Degree in Graphic Design",
+    institution: "UNIVALI — Universidade do Vale do Itajaí",
+    period: "2011–2013",
+  },
+];
+
 const achievementIcons = { circleStar: CircleStar, trophy: Trophy };
 
 const achievements = [
@@ -328,7 +346,36 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 3. Testimonials */}
+        {/* 3. Education */}
+        <section className="w-full border-t border-slate-800/60">
+          <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
+            <h2 className="mb-8 md:mb-10 text-[32px] md:text-[40px] font-bold tracking-[-0.01em] text-white">
+              Education
+            </h2>
+            <ul className="flex flex-col border-b border-slate-800/60">
+              {education.map((item) => (
+                <li
+                  key={item.qualification}
+                  className="grid grid-cols-1 md:grid-cols-[240px_1fr] gap-2 md:gap-12 py-6 md:py-8 border-t border-slate-800/60"
+                >
+                  <p className="text-[13px] font-medium text-slate-400 md:pt-[3px]">
+                    {item.period}
+                  </p>
+                  <div className="flex flex-col gap-1">
+                    <h3 className="text-[16px] md:text-[18px] font-semibold text-white">
+                      {item.qualification}
+                    </h3>
+                    <p className="text-[14px] md:text-[15px] text-slate-400">
+                      {item.institution}
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* 4. Testimonials */}
         <section className="w-full border-t border-slate-800/60">
           <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
             <div className="mb-10 md:mb-12 flex flex-col gap-3">
@@ -392,7 +439,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 4. Skills & Expertise */}
+        {/* 5. Skills & Expertise */}
         <section className="w-full border-t border-slate-800/60">
           <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
             <div className="w-full md:w-2/3 lg:w-1/2">
@@ -420,7 +467,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 5. Recognition & Achievements */}
+        {/* 6. Recognition & Achievements */}
         <section className="w-full border-t border-slate-800/60">
           <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20 py-16 md:py-20">
             <div className="mb-10 md:mb-12 flex flex-col gap-3">
@@ -463,7 +510,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 6. My Process */}
+        {/* 7. My Process */}
         <Process divider />
 
         <Contact divider />
