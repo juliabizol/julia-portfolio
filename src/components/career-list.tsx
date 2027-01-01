@@ -111,7 +111,10 @@ export function CareerList({ items }: { items: CareerItem[] }) {
         </div>
       </div>
 
-      <div className="border-t border-slate-800/60 py-3 md:py-4">
+      {/* No top border: the divider above the control comes from the first
+          hidden row (between the third and fourth experiences), so it only
+          appears — and fades in — when the list is expanded. */}
+      <div className="py-3 md:py-4">
         <button
           ref={buttonRef}
           type="button"
